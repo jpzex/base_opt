@@ -1,0 +1,480 @@
+=== META (Device / Dispositivo) ===
+codename: fogos
+android_version: 14
+kernel: Linux localhost 5.4.274-moto-gf9c45805b74d #1 SMP PREEMPT Tue Dec 24 10:25:20 CST 2024 aarch64 Android
+
+=== TOPOLOGY (RAM & SoC) ===
+ram_total_kb: 3544884
+cpus_total: 8
+cpus_online: 0-7
+soc_type: heterogeneous
+cluster_0 (little): 0-5 max_freq_khz=1804800
+cluster_1 (big): 6-7 max_freq_khz=2208000
+
+=== STORAGE (M4 & zram) ===
+mmcblk1 | scheduler=[mq-deadline] kyber bfq none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=256 | nomerges=0 | rq_affinity=1 | iostats=0 | add_random=0 | rotational=0
+sda | scheduler=[mq-deadline] kyber bfq none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=0 | add_random=0 | rotational=0
+sdb | scheduler=[mq-deadline] kyber bfq none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=0 | add_random=0 | rotational=0
+sdc | scheduler=[mq-deadline] kyber bfq none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=0 | add_random=0 | rotational=0
+sdd | scheduler=[mq-deadline] kyber bfq none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=0 | add_random=0 | rotational=0
+sde | scheduler=[mq-deadline] kyber bfq none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=0 | add_random=0 | rotational=0
+sdf | scheduler=[mq-deadline] kyber bfq none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=0 | add_random=0 | rotational=0
+dm-0 | scheduler=none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-1 | scheduler=none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-10 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-11 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-12 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-13 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-14 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-15 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-16 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-18 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-19 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-2 | scheduler=none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-20 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-21 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-22 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-24 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-27 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-28 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-3 | scheduler=none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-30 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-31 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-36 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-37 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-39 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-41 | scheduler=none | max_hw_sectors_kb=512 | max_sectors_kb=512 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-6 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-7 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-8 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+dm-9 | scheduler=none | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+loop0 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop1 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop10 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop11 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop12 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop13 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop14 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop15 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop16 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop17 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop18 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop19 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop2 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop20 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop21 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop22 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop23 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop24 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop25 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop26 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop27 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop28 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop29 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop3 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop30 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop31 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop32 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop33 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop34 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop35 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop36 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop37 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop38 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop39 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop4 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop40 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop41 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop42 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=128 | read_ahead_kb=512 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop5 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop6 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=2 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop7 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop8 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+loop9 | scheduler=[none] | max_hw_sectors_kb=1280 | max_sectors_kb=1280 | nr_requests=32 | read_ahead_kb=128 | nomerges=0 | rq_affinity=1 | iostats=1 | add_random=0 | rotational=0
+zram0 | disksize=3629961216 | scheduler=none | max_hw_sectors_kb=127 | max_sectors_kb=127 | nr_requests=128 | read_ahead_kb=512 | nomerges=0 | rq_affinity=0 | iostats=0 | add_random=0 | rotational=0
+
+=== CPUSET ===
+cpuset_root: /dev/cpuset
+cpuset_file: cpus
+root=0-7
+audio-app=1-2
+background=0-1
+boost-app=1-7
+camera-daemon=0-6
+foreground=0-6
+h-background=0-5
+h-foreground=0-6
+restricted=0-3
+system-background=0-5
+top-app=0-7
+
+=== PROCESSES (M8 Discovery) ===
+.dataservices | foreground
+.qtidataservices | foreground
+ATFWD-daemon | root
+[adsp] | root
+[apr_driver] | root
+[at_usb0] | root
+[at_usb1] | root
+[at_usb2] | root
+[blk_crypto_wq] | root
+[blkcg_punt_bio] | root
+[cam-cpas] | root
+[cam_cci_wq] | root
+[cds_recovery_wo] | root
+[cdsprm-wq-delay] | root
+[cdsprm-wq] | root
+[cfg80211] | root
+[chipone-tddi-es] | root
+[chipone-tddi-wo] | root
+[clnt_req] | root
+[config_load] | root
+[config_store] | root
+[core_ctl/*] | root
+[cpuhp/*] | root
+[crtc_commit:*] | root
+[crtc_event:*] | root
+[cryptd] | root
+[devfreq_wq] | root
+[dm_bufio_cache] | root
+[dpl_ctrl] | root
+[dsi_dma_cmd_wor] | root
+[dsi_err_workq] | root
+[edac-poller] | root
+[erofs_worker/*] | root
+[ext4-rsv-conver] | root
+[f2fs_discard-25] | root
+[f2fs_flush-254:*] | root
+[f2fs_gc-254:*] | root
+[fs16xx] | root
+[glink_adsp] | root
+[glink_cdsp] | root
+[glink_modem] | root
+[glink_rpm-glink] | root
+[governor_msm_ad] | root
+[hw_load] | root
+[hw_store] | root
+[hwrng] | root
+[ion-pool-cached] | root
+[ion-pool-uncach] | root
+[ion_system_heap] | root
+[ipa_interrupt_w] | root
+[ipa_pm_activate] | root
+[ipa_power_mgmt] | root
+[ipa_usb_wq] | root
+[iparepwq104] | root
+[iparepwq105] | root
+[iparepwq32] | root
+[iparepwq33] | root
+[iparepwq34] | root
+[iparepwq35] | root
+[iparepwq36] | root
+[iparepwq95] | root
+[ipawq104] | root
+[ipawq105] | root
+[ipawq32] | root
+[ipawq33] | root
+[ipawq34] | root
+[ipawq35] | root
+[ipawq36] | root
+[ipawq95] | root
+[ipv6_addrconf] | root
+[irq/*] | root
+[jbd2/*] | root
+[k_ipa_usb] | root
+[kauditd] | root
+[kblockd] | root
+[kcompactd0] | background
+[kdmflush] | root
+[kgsl-events] | root
+[kgsl-mementry] | root
+[kgsl-workqueue] | root
+[kgsl_devfreq_wq] | root
+[kgsl_worker_thr] | root
+[krfcommd] | root
+[ksoftirqd/*] | root
+[kswapd0:*] | h-background
+[kthreadd] | root
+[kverityd] | root
+[kworker/*] | root
+[loop0] | root
+[loop10] | root
+[loop11] | root
+[loop12] | root
+[loop13] | root
+[loop14] | root
+[loop15] | root
+[loop16] | root
+[loop17] | root
+[loop18] | root
+[loop19] | root
+[loop1] | root
+[loop20] | root
+[loop21] | root
+[loop22] | root
+[loop23] | root
+[loop24] | root
+[loop25] | root
+[loop26] | root
+[loop27] | root
+[loop28] | root
+[loop29] | root
+[loop2] | root
+[loop30] | root
+[loop31] | root
+[loop32] | root
+[loop33] | root
+[loop34] | root
+[loop35] | root
+[loop36] | root
+[loop37] | root
+[loop38] | root
+[loop39] | root
+[loop3] | root
+[loop40] | root
+[loop41] | root
+[loop42] | root
+[loop4] | root
+[loop5] | root
+[loop6] | root
+[loop7] | root
+[loop8] | root
+[loop9] | root
+[memlat_wq] | root
+[migration/*] | root
+[mm_percpu_wq] | root
+[mmc_complete] | root
+[modem] | root
+[mot_actuator_wq] | root
+[msm-watchdog] | root
+[msm_perf:*] | root
+[msm_vidc_worker] | root
+[netns] | root
+[ngd_notify_sl1] | root
+[ngd_rx_thread1] | root
+[oom_reaper] | root
+[pm_workerq_venu] | root
+[pp_event] | root
+[psimon] | root
+[q6fsm-vbat] | root
+[qc_ufs_qos_swq] | root
+[qcom,cam-cpas-c] | root
+[qcom,cam-ope-cd] | root
+[qcom,cam_virtua] | root
+[qcrypto_seq_res] | root
+[qdss] | root
+[qdss_mdm] | root
+[qrtr_ns] | root
+[qrtr_rx] | root
+[qseecom-unload-] | root
+[qseecom-unreg-l] | root
+[rcu_gp] | root
+[rcu_par_gp] | root
+[rcu_preempt] | root
+[rcu_tasks_kthre] | root
+[rcuog/*] | root
+[rcuop/*] | root
+[rmnet_ctlwq] | root
+[rmnet_ctrl] | root
+[rot_commitq_0_0] | root
+[rot_commitq_0_1] | root
+[rot_doneq_0_0] | root
+[rot_doneq_0_1] | root
+[rot_fenceq_0_0] | root
+[rot_fenceq_0_10] | root
+[rot_fenceq_0_11] | root
+[rot_fenceq_0_12] | root
+[rot_fenceq_0_13] | root
+[rot_fenceq_0_14] | root
+[rot_fenceq_0_15] | root
+[rot_fenceq_0_1] | root
+[rot_fenceq_0_2] | root
+[rot_fenceq_0_3] | root
+[rot_fenceq_0_4] | root
+[rot_fenceq_0_5] | root
+[rot_fenceq_0_6] | root
+[rot_fenceq_0_7] | root
+[rot_fenceq_0_8] | root
+[rot_fenceq_0_9] | root
+[rq_stats] | root
+[sb-1] | root
+[scsi_eh_0] | root
+[scsi_tmf_0] | root
+[sdhci] | root
+[sdhci_msm_gener] | root
+[spi0] | root
+[system] | root
+[transport_power] | root
+[uas] | root
+[uaudio_svc] | root
+[ufs_clk_gating_] | root
+[ufs_clkscaling_] | root
+[ufs_eh_wq_0] | root
+[vidc_core_workq] | root
+[watchdogd] | root
+[wda_wq] | root
+[wlan_logging_th] | root
+[writeback] | root
+adpl | root
+adsprpcd | root
+android.hardware.atrace@1.0-service | root
+android.hardware.audio.service | foreground
+android.hardware.biometrics.face@1.0-service.face-isv | root
+android.hardware.biometrics.fingerprint@2.1-goodixservice | foreground
+android.hardware.bluetooth@1.0-service-qti | root
+android.hardware.boot@1.1-service | root
+android.hardware.camera.provider@2.4-service_64 | foreground
+android.hardware.cas@1.2-service | foreground
+android.hardware.drm@1.3-service.clearkey | foreground
+android.hardware.drm@1.3-service.widevine | foreground
+android.hardware.gatekeeper@1.0-service-qti | root
+android.hardware.gnss@2.1-service-qti | root
+android.hardware.health@2.1-service | root
+android.hardware.keymaster@4.1-service-qti | root
+android.hardware.lights-service.qti | root
+android.hardware.memtrack@1.0-service | root
+android.hardware.nfc@1.2-service.sec | root
+android.hardware.power-service | root
+android.hardware.sensors@2.0-service.multihal | system-background
+android.hardware.thermal@2.0-service.qti | root
+android.hardware.usb@1.2-service-qti | root
+android.hardware.wifi@1.0-service | root
+android.hidl.allocator@1.0-service | root
+android.process.media | foreground
+android.system.suspend-service | root
+audioadsprpcd | root
+audioserver | foreground
+cameraserver | foreground
+capsense_reset | root
+cdsprpcd | root
+cnd | root
+cnss-daemon | root
+com.android.externalstorage | foreground
+com.android.networkstack.process | foreground
+com.android.nfc | foreground
+com.android.phone | foreground
+com.android.se | foreground
+com.android.systemui | foreground
+com.bluetooth.aptxmode | foreground
+com.google.android.adservices.api | foreground
+com.google.android.ext.services | foreground
+com.google.android.inputmethod.latin | top-app
+com.google.android.providers.media.module | foreground
+com.motorola.actions | foreground
+com.motorola.android.nativedropboxagent | foreground
+com.motorola.android.providers.chromehomepage | background
+com.motorola.carriersettingsext | background
+com.motorola.dciservice | foreground
+com.motorola.hardware.display.panel@1.1-service | foreground
+com.motorola.hardware.display.touch@1.4-service | foreground
+com.motorola.launcher3 | foreground
+com.motorola.modemservice | foreground
+com.motorola.msimsettings | foreground
+com.motorola.nrmodemservice | foreground
+com.motorola.process.slpc | foreground
+com.motorola.process.system | foreground
+com.motorola.thermalservice | foreground
+com.qti.phone | foreground
+com.qualcomm.location | foreground
+com.qualcomm.qti.workloadclassifier | foreground
+credstore | root
+diag-router | root
+dpmQmiMgr | root
+dpmd | root
+drmserver | foreground
+dspservice | root
+gatekeeperd | system-background
+gpuservice | foreground
+hvdcp_opti | root
+hwservicemanager | foreground
+ims_rtp_daemon | root
+imsdaemon | root
+incidentd | root
+init | root
+installd | background
+ip6tables-restore | root
+ipacm | root
+ipacm-diag | root
+iptables-restore | root
+keymint | root
+keystore2 | foreground
+lmkd | foreground
+loc_launcher | root
+logd | background
+lowi-server | root
+lspd | root
+media.codec | foreground
+media.extractor | foreground
+media.hwcodec | foreground
+media.metrics | foreground
+media.swcodec | foreground
+mediaserver | foreground
+mlid | root
+motorola.hardware.camera.desktop@2.0-service | foreground
+motorola.hardware.camera.imgtuner@2.0-service | foreground
+motorola.hardware.fdrcontrol@1.2-service | root
+motorola.hardware.fmradio@1.0-service | root
+motorola.hardware.health@2.0-service | root
+motorola.hardware.input@1.1-service | foreground
+motorola.hardware.power-service | root
+motorola.hardware.vibrator@1.0-service | root
+msm_irqbalance | root
+netd | root
+netmgrd | root
+org.codeaurora.ims | foreground
+pd-mapper | root
+perfservice | root
+pm-proxy | root
+pm-service | root
+port-bridge | root
+poweropt-service | root
+prng_seeder | root
+qccsyshal@1.2-service | root
+qcrilNrd | root
+qmi_motext_hook | root
+qmipriod | root
+qrtr-ns | root
+qseecomd | root
+qsguard | root
+qspmsvc | root
+qti | root
+rmt_storage | root
+sensors.qti | root
+servicemanager | foreground
+sh | top-app,root
+shsusrd | root
+sscrpcd | root
+statsd | background
+storaged | system-background
+subsystem_ramdump | root
+surfaceflinger | foreground
+system_server | h-foreground
+tftp_server | root
+thermal-engine | root
+time_daemon | root
+tombstoned | system-background
+ueventd | root
+update_engine | system-background
+vendor.display.color@1.0-service | foreground
+vendor.dolby.hardware.dms@2.0-service | root
+vendor.dolby.media.c2@1.0-service | foreground
+vendor.qti.hardware.capabilityconfigstore@1.0-service | root
+vendor.qti.hardware.display.allocator-service | foreground
+vendor.qti.hardware.display.composer-service | foreground
+vendor.qti.hardware.eid@1.0-service | root
+vendor.qti.hardware.limits@1.0-service | root
+vendor.qti.hardware.perf@2.2-service | root
+vendor.qti.hardware.sensorscalibrate@1.0-service | root
+vendor.qti.hardware.servicetracker@1.2-service | root
+vendor.qti.hardware.soter@1.0-service | root
+vendor.qti.hardware.vibrator.service | root
+vendor.qti.qspmhal@1.0-service | root
+vndservicemanager | foreground
+vold | foreground
+wfdhdcphalservice | root
+wfdvndservice | root
+wificond | root
+wifidisplayhalservice | foreground
+xtra-daemon | root
+zygote | foreground
+zygote64 | foreground
