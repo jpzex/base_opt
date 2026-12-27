@@ -1,0 +1,7 @@
+id=jpzex-base_opt
+name=base_opt
+version=v1.3.1
+versionCode=1310
+author=jpzex
+description=Optimization script to remove system bottlenecks. Follow @JpzexReleases on Telegram for more.
+updateJson=https://raw.githubusercontent.com/jpzex/base_opt/master/update.json
